@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}
+    Articoli e Giornalisti
+{% endblock title %}
+{% block content %}
+    {% for articolo in articoli %}
+        <p><strong>Titolo:</strong> 
+        <a href="/news/articoli/{{ articolo.id }}/">{{ articolo.titolo }}</a> - <strong>Autore:</strong> {{ articolo.giornalista }} </p>
+
+        <p><strong>Contenuto:</strong> 
+        {{ articolo.contenuto }}
+        </p>
+        <P><strong>Autore:</strong> 
+        <a href="{% url 'news:giornalistaDetailView' articolo.giornalista.id %}">{{ articolo.giornalista }}</a>
+        </p>
+    {% endfor %}
+
+{% endblock content %}
