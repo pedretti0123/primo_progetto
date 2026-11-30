@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}
+    Contatti
+{% endblock title %}
+{% block content %}
+    {% for contatto in contatti %}
+        <p>{{ contatto.nome }} {{ contatto.cognome }} - {{ contatto.email }}</p>
+        <p>{{ contatto.contenuto }}</p>
+        <hr>
+    {% endfor %}
+
+{% endblock content %}

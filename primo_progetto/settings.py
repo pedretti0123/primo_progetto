@@ -41,7 +41,10 @@ INSTALLED_APPS = [
     'prima_app',
     'seconda_app',
     'news',
-    'prova_pratica_1_B'
+    'prova_pratica_1_B',
+    'forms_app',
+    'crispy_forms',
+    'crispy_bootstrap4',
 ]
 
 MIDDLEWARE = [
@@ -63,7 +66,8 @@ TEMPLATES = [
                 os.path.join(BASE_DIR, 'primo_progetto/templates'),
                 os.path.join(BASE_DIR, 'seconda_app/templates/seconda_app'),
                 os.path.join(BASE_DIR, 'news/templates/news'),
-                os.path.join(BASE_DIR, 'prova_pratica_1_B/template/prova_pratica_1_B')],
+                os.path.join(BASE_DIR, 'prova_pratica_1_B/templates/prova_pratica_1_B'),
+                os.path.join(BASE_DIR, 'forms_app/templates/forms_app')],
 
         'APP_DIRS': True,
         'OPTIONS': {
@@ -130,3 +134,5 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+CRISPY_TEMPLATE_PACK = 'bootstrap4'
+CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap4"
